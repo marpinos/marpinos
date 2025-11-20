@@ -1,16 +1,55 @@
-## Hi there 👋
+# 👋 Hola, soy Marion Pino
 
-<!--
-**marpinos/marpinos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista en Programación con experiencia en soporte TI, automatización de procesos y desarrollo de software. Trabajo con tecnologías que permiten mejorar la eficiencia operativa, optimizar flujos de trabajo y entregar soluciones claras a usuarios y equipos.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologías y Herramientas
+
+- **Lenguajes:** Java, Python, JavaScript  
+- **Bases de datos:** SQL Server  
+- **Frontend:** HTML, CSS, JavaScript  
+- **Automatización:** Power Automate, Microsoft Forms, SharePoint  
+- **Herramientas:** Git, GitHub, Microsoft 365  
+- **Metodologías:** Scrum, Kanban  
+
+---
+
+## 📂 Portafolio de Proyectos
+
+### 🔹 Automatización de Procesos TI – DHL IT & BPO
+Automatización de flujos del área IT & BPO utilizando Power Automate y SharePoint para optimizar la gestión de solicitudes, generación de reportes y control interno.
+
+**Tecnologías:** Power Automate, SharePoint, Forms  
+**Aporte:** Reducción de trabajo manual, estandarización de procesos y mejora en la trazabilidad.
+
+---
+
+### 🔹 Sistema Web “Rincones Escondidos”
+Proyecto académico orientado a la creación de una plataforma web para mostrar información de parques, gestionar usuarios y consumir datos desde APIs externas.
+
+**Tecnologías:** HTML, CSS, JavaScript, SQL, API REST  
+**Aporte:** Diseño estructurado del sistema, creación de base de datos y modelado entidad–relación.
+
+---
+
+### 🔹 Ejercicios de Programación
+Colección de programas desarrollados para fortalecer lógica, estructuras de control, manejo de datos y resolución de problemas reales.
+
+**Tecnologías:** Java, Python, JavaScript  
+
+---
+
+## 🌱 Actualmente aprendiendo
+
+- Desarrollo frontend avanzado  
+- SQL para análisis y reportes  
+- Automatización de procesos TI  
+- Mejores prácticas en soporte técnico  
+
+---
+
+## 📫 Contacto
+
+📧 **marionpinosarmiento@gmail.com**  
+📍 Lampa, Región Metropolitana, Chile  
